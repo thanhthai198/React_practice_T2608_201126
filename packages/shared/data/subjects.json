@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "subject": "ReactJS",
+    "description": "ReactJS is an open-source JavaScript library developed by Meta (Facebook) for building user interfaces. It lets developers create fast, interactive web applications from small, reusable components, and uses a virtual DOM to update only the parts of the page that change.",
+    "image": "image/reactjs.png"
+  },
+  {
+    "id": 2,
+    "subject": "PHP",
+    "description": "PHP (Hypertext Preprocessor) is a popular server-side scripting language designed for web development. It runs on the web server, generates dynamic HTML pages, works easily with databases such as MySQL, and powers platforms like WordPress and frameworks like Laravel.",
+    "image": "image/php.png"
+  },
+  {
+    "id": 3,
+    "subject": ".NET",
+    "description": ".NET is a free, cross-platform development platform created by Microsoft. Using languages such as C#, developers can build many kinds of applications: web apps and APIs with ASP.NET Core, desktop software, cloud services and mobile apps, running on Windows, Linux and macOS.",
+    "image": "image/net.png"
+  },
+  {
+    "id": 4,
+    "subject": "Python",
+    "description": "Python is a high-level, general-purpose programming language known for its simple, readable syntax. It is widely used for web development, automation, data analysis, artificial intelligence and machine learning, and is often the first language recommended for beginners.",
+    "image": "image/python.png"
+  },
+  {
+    "id": 5,
+    "subject": "Spring Boot",
+    "description": "Spring Boot is an open-source Java framework built on top of the Spring Framework. It simplifies creating stand-alone, production-ready applications through auto-configuration and an embedded web server, making it a popular choice for building REST APIs and microservices.",
+    "image": "image/spring.png"
+  }
+]

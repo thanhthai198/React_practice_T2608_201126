@@ -1,0 +1,20 @@
+{
+  "name": "fpt-aptech-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web": "yarn workspace @fpt/web dev",
+    "web:build": "yarn workspace @fpt/web build",
+    "mobile": "yarn workspace @fpt/mobile start",
+    "android": "yarn workspace @fpt/mobile android",
+    "ios": "yarn workspace @fpt/mobile ios"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thanhthai198/React_practice_T2608_201126.git"
+  }
+}
